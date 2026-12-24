@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>VeriChain ID · Blockchain-Based Digital Identity & Document Verification</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M12 2l8 3v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V5z' fill='%232fd8e6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<canvas id="bg"></canvas><canvas id="fx"></canvas>
+<div class="app">
+  <header class="top">
+    <div class="brand" onclick="VC.go('overview')">
+      <svg width="40" height="44" viewBox="0 0 40 44"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#c25cf0"/></linearGradient></defs><path d="M20 2l16 6v12c0 10-7 18-16 22C11 38 4 30 4 20V8z" fill="none" stroke="url(#lg)" stroke-width="2.6"/><circle cx="20" cy="17" r="4.5" fill="none" stroke="url(#lg)" stroke-width="2.4"/><path d="M11.5 31c1.5-5 5-7 8.5-7s7 2 8.5 7" fill="none" stroke="url(#lg)" stroke-width="2.4" stroke-linecap="round"/></svg>
+      VeriChain ID
+    </div>
+    <div class="vr"></div>
+    <div class="ttl">
+      <h1>BLOCKCHAIN-BASED DIGITAL IDENTITY &amp; DOCUMENT VERIFICATION SYSTEM</h1>
+      <span class="pill"><i class="dot cy"></i>Decentralized Identity Ledger • Active Block Stream • Dynamic 10s Color-Shifting Wave Active <i class="dot" style="margin-left:4px"></i></span>
+    </div>
+    <div class="net" id="net">Connecting to ledger…</div>
+    <div class="user" id="userchip" tabindex="0" role="button"></div>
+  </header>
+  <nav class="tabs" id="tabs" role="tablist"></nav>
+  <main id="view"></main>
+</div>
+<div id="toasts" aria-live="polite"></div>
+<script src="/static/vendor/three.min.js"></script>
+<script src="/static/vendor/vcrypto.min.js"></script>
+<script src="/static/vendor/land.js"></script>
+<script src="/static/js/core.js"></script>
+<script src="/static/js/scenes.js"></script>
+<script src="/static/js/app.js"></script>
+<script src="/static/js/views-main.js"></script>
+<script src="/static/js/views-ops.js"></script>
+<script src="/static/js/views-trust.js"></script>
+<script>VC.boot();</script>
+</body>
+</html>
